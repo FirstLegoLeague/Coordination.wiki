@@ -1,4 +1,4 @@
- # General IT repository
+# General IT repository
 In this repository we have general documents, intended to keep an overview of the current requirements, development efforts, agreements made etc. Always refer to the individual repo's for the actual status of the development and to add new issues. 
 
 
@@ -19,9 +19,8 @@ In this repository we have general documents, intended to keep an overview of th
 | Team app | Frontend | Application to run on mobile devices to inform teams | Felix | Alpha | 3 weeks ago |
 |------|------|-------|--------|------|-------------|
 
-* Core * Required to run a tournament
-* Frontend * Application for direct interaction with teams and audience 
-* Backend * Applications run in the background to facilitate application connections
-* Display * Application aimed at video/display output
-* Development * Tools to support developpers
-* 
+* **Core**  Required to run a tournament
+* **Frontend**  Application for direct interaction with teams and audience 
+* **Backend**  Applications run in the background to facilitate application connections
+* **Display**  Application aimed at video/display output
+* **Development**  Tools to support developpers
