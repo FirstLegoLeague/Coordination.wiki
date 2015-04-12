@@ -17,7 +17,7 @@ In this repository we have general documents, intended to keep an overview of th
 | [GraphicsPack](https://github.com/FirstLegoLeague/graphicsPack)| Development | Various elements to create consitent look across frontend applications | Rikkert | Beta | 1 month ago |
 | [Displaysystem](https://github.com/FirstLegoLeague/displaySystem)| Display | Simple display for project of FLL related data | Rikkert | Beta | 2 days ago |
 | [Team app](https://github.com/FirstLegoLeague/Team-app) | Frontend | Application to run on mobile devices to inform teams | Felix | Alpha | 3 weeks ago |
-|------|------|-------|--------|------|-------------|
+
 
 * **Core**  Required to run a tournament
 * **Frontend**  Application for direct interaction with teams and audience 
