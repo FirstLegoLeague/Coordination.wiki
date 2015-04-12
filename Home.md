@@ -8,7 +8,7 @@ In this repository we have general documents, intended to keep an overview of th
 |------|------|-------|--------|------|-------------|
 | [Scoring](https://github.com/FirstLegoLeague/fllscoring) | Core | Scoring system for robot game and team administration | Released | Rikkert | 13 days ago |
 | [Judging](https://github.com/FirstLegoLeague/flljudging) | Core | Judging application for Rubrics and nominations | Development | Kenny | 1 month ago |
-| [https://github.com/FirstLegoLeague/twitter-admin](Twitter admin) | Display | Administrator interface for Twitter video-overlay | Released | Martin | 1 year ago |
+| [(Twitter admin](https://github.com/FirstLegoLeague/twitter-admin) | Display | Administrator interface for Twitter video-overlay | Released | Martin | 1 year ago |
 | [Clock](https://github.com/FirstLegoLeague/clock)| Core | Application for networked clocks run from browser with minimal delay | Released | Rikkert | 1 year ago |
 | [Scoring data](https://github.com/FirstLegoLeague/Scoring-Data) | Development | Anonymous scoring sheets of past FLL events for testing | Released | Kenny | 3 months ago |
 | [MQ Protocol](https://github.com/FirstLegoLeague/mq-protocols) | Backend | Protocol definition and implementation for exchanging data between applications | Beta | Rikkert | 3 months ago |
