@@ -1,4 +1,3 @@
-# General IT repository
 In this repository we have general documents, intended to keep an overview of the current requirements, development efforts, agreements made etc. Always refer to the individual repo's for the actual status of the development and to add new issues. 
 
 @TODO Kenny: split up page in different pages
