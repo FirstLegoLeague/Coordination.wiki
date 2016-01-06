@@ -87,17 +87,17 @@ This is a task for MHub Relay, use the following configuration:
 		},
 		"bindings": {
 			"twitter": {
-				"input": "local/twitter",
+				"input": {node: "local/twitter", pattern: "twitter:*"},
 				"output": "local/overlay",
 				"transform": "./transformTwitter.js",
 			},
 			"scoring": {
-				"input": "local/twitter",
+				"input": {node: "local/scoring", pattern: "ranking:*"},
 				"output": "local/overlay",
 				"transform": "./transformScoring.js",
 			},
 			"clock": {
-				"input": "local/overlay",
+				"input": {node: "local/overlay", pattern: "clock:*"},
 				"output": "local/clock",
 			}
 		}
