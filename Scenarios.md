@@ -11,7 +11,7 @@ Below we descibe some usage scenarios and the way to set it all up. If you are l
 
 Scoring and clock
 
-![regional setup](regional-setup.png)
+![regional setup](Regional-setup.png)
 
 [Our scoring app](https://github.com/FirstLegoLeague/fllscoring) can currently be used in two ways, with a local install and as hosted service. For regional finals, provided you have a stable internet connection, the hosted service is preferable. To get access, see the [subscription link at fll-tools.com](http://www.fll-tools.com/scoring/).
 
