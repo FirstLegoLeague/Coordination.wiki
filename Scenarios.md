@@ -1,0 +1,49 @@
+# Deployment scenarios
+
+Since our software is setup in a modular way (see [Architecture](Architecture.md)), it is very flexible. However, it can also be difficult to see the forest for the trees.
+
+Below we descibe some usage scenarios and the way to set it all up. If you are looking to setting up your own systems, this is the best place to start
+
+- [Regional Finals](#regional-finals)
+- [National Finals](#national-finals)
+
+## Regional Finals
+
+## National Finals
+
+Fire everything!
+
+![national setup](national-setup.png)
+
+### basics
+
+[Our scoring app](https://github.com/FirstLegoLeague/fllscoring) can currently be used in two ways:
+
+- locally, see the [installation instructions](https://github.com/FirstLegoLeague/fllscoring#using) to set up your in-house server. Basically, install [nodejs](http://nodejs.org/) and clone the repository.
+- hosted, we provide it for you. To get access, see the [subscription link at fll-tools.com](http://www.fll-tools.com/scoring/).
+
+Next, we want some video to entertain the masses. We use [Caspar](http://www.casparcg.com/) for our video production. Caspar is an advanced video playout software that allows you to direct multiple video sources and work with overlays and such. It allows for an HTML Producer to overlay a website over the video output. This is useful for displaying data, which is the main raison d'etre for our display system.
+
+[Our display system](https://github.com/FirstLegoLeague/displaySystem) is a web based tool to provide video overlays. It can be used standalone, using a webcam, but in this case, we use it as a HTML producer to Caspar. It can also be used online and locally, but really, installing it locally is the best option.
+
+- [Download](https://github.com/FirstLegoLeague/displaySystem/archive/gh-pages.zip) and run a local webserver.
+
+We need a countdown clock of course. We have a [very simple clock](https://github.com/FirstLegoLeague/clock). It can also be used online and locally, but really, installing it locally is the best option. You may use caspar to show the clock, but you can also set up a dedicated computer and screen.
+
+- [Download](https://github.com/FirstLegoLeague/clock/archive/master.zip) and run a local webserver
+
+### plugging in
+
+All these modules (scoring, caspar, display system, clock) can be used individually, but they really shine if they can talk.
+
+[MHub](https://github.com/poelstra/mhub) is a messaging system. Install it locally: `npm install -g mhub`
+
+[MHub Relay](https://github.com/poelstra/mhub-relay) can translate messages so that modules can understand each other. Install it locally: `npm install -g mhub-relay`
+
+This requires some configuration in scoring, display system and clock, as well as some on mhub. Just to tell where these systems can find each other.
+
+(todo)
+
+### social media
+
+(todo)
