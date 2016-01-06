@@ -88,7 +88,7 @@ This is a task for MHub Relay, use the following configuration:
 		"bindings": {
 			"twitter": {
 				"input": "local/twitter",
-				"output": "local/scoring",
+				"output": "local/overlay",
 				"transform": "./transformTwitter.js",
 			},
 			"scoring": {
@@ -96,7 +96,7 @@ This is a task for MHub Relay, use the following configuration:
 				"output": "local/overlay",
 				"transform": "./transformScoring.js",
 			},
-			"scoring": {
+			"clock": {
 				"input": "local/overlay",
 				"output": "local/clock",
 			}
