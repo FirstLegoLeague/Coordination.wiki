@@ -1,6 +1,6 @@
 # Deployment scenarios
 
-Since our software is setup in a modular way (see [Architecture](Architecture.md)), it is very flexible. However, it can also be difficult to see the forest for the trees.
+Since our software is setup in a modular way (see [Architecture](https://github.com/FirstLegoLeague/General-IT/wiki#architecture))  , it is very flexible. However, it can also be difficult to see the forest for the trees.
 
 Below we descibe some usage scenarios and the way to set it all up. If you are looking to setting up your own systems, this is the best place to start
 
