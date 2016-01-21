@@ -26,7 +26,7 @@ We need a countdown clock of course. We have a [very simple clock](https://githu
 
 Fire everything!
 
-![national setup](national-setup.png)
+![national setup](National-setup.png)
 
 ### basics
 
