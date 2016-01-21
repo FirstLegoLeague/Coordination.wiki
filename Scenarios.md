@@ -45,6 +45,10 @@ We need a countdown clock of course. We have a [very simple clock](https://githu
 
 - [Download](https://github.com/FirstLegoLeague/clock/archive/master.zip) and run a local webserver
 
+Messages are sent from scoring when someone feels they're ready. However, you might like to put them on your display only after your cue. We created [On-Q](https://github.com/FirstLegoLeague/on-q) for this
+
+- [Download](https://github.com/FirstLegoLeague/on-q/archive/gh-pages.zip) and run a local webserver. Adjust the settings in the application
+
 ### plugging in
 
 All these modules (scoring, caspar, display system, clock) can be used individually, but they really shine if they can talk.
@@ -59,7 +63,7 @@ Use the following configuration for mhub:
 
 	{
 		"port": 13900,
-		"nodes": ["overlay", "scoring", "twitter", "clock"],
+		"nodes": ["overlay", "scoring", "twitter", "clock", "onq-in", "onq-out"],
 		"bindings": []
 	}
 
@@ -86,17 +90,21 @@ This is a task for MHub Relay, use the following configuration:
 			"local": "ws://104.197.78.164:13900"
 		},
 		"bindings": {
-			"twitter": {
+			"twitter->overlay": {
 				"input": {node: "local/twitter", pattern: "twitter:*"},
 				"output": "local/overlay",
 				"transform": "./transformTwitter.js",
 			},
-			"scoring": {
+			"scoring->onq": {
 				"input": {node: "local/scoring", pattern: "ranking:*"},
+				"output": "local/onq-in"
+			},
+			"onq->overlay": {
+				"input": {node: "local/onq-out", pattern: "ranking:*"},
 				"output": "local/overlay",
 				"transform": "./transformScoring.js",
 			},
-			"clock": {
+			"overlay->clock": {
 				"input": {node: "local/overlay", pattern: "clock:*"},
 				"output": "local/clock",
 			}
