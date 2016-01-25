@@ -1,6 +1,6 @@
 //todo
 
-module.export = function(msg) {
+module.exports = function(msg) {
     var modified = msg.clone();
     modified.data = {
         id: modified.data.statusId,
