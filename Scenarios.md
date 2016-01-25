@@ -83,32 +83,32 @@ We need the following connections for messages to flow:
 - **scoring** -> **overlay** to display rankings on displaySystem
 - **overlay** -> **clock** to start and stop the clock from the overlay controls
 
-This is a task for MHub Relay, use the following configuration:
+This is a task for MHub Relay, use the [following configuration](mhub_national_config.json):
 
 	{
-		"connections": {
-			"local": "ws://104.197.78.164:13900"
-		},
-		"bindings": {
-			"twitter->overlay": {
-				"input": {node: "local/twitter", pattern: "twitter:*"},
-				"output": "local/overlay",
-				"transform": "./transformTwitter.js",
-			},
-			"scoring->onq": {
-				"input": {node: "local/scoring", pattern: "ranking:*"},
-				"output": "local/onq-in"
-			},
-			"onq->overlay": {
-				"input": {node: "local/onq-out", pattern: "ranking:*"},
-				"output": "local/overlay",
-				"transform": "./transformScoring.js",
-			},
-			"overlay->clock": {
-				"input": {node: "local/overlay", pattern: "clock:*"},
-				"output": "local/clock",
-			}
-		}
+	    "connections": {
+	        "local": "ws://localhost:13900"
+	    },
+	    "bindings": {
+	        "twitter->overlay": {
+	            "input": {"node": "local/twitter", "pattern": "twitter:*"},
+	            "output": "local/overlay",
+	            "transform": "./transformTwitter.js",
+	        },
+	        "scoring->onq": {
+	            "input": {"node": "local/scoring", "pattern": "ranking:*"},
+	            "output": "local/onq-in"
+	        },
+	        "onq->overlay": {
+	            "input": {"node": "local/onq-out", "pattern": "ranking:*"},
+	            "output": "local/overlay",
+	            "transform": "./transformScoring.js",
+	        },
+	        "overlay->clock": {
+	            "input": {"node": "local/overlay", "pattern": "clock:*"},
+	            "output": "local/clock",
+	        }
+	    }
 	}
 
 Note that the twitter and the scoring messages are transformed. The transformers can be downloaded here:
