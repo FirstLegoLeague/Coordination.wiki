@@ -9,6 +9,7 @@ module.exports = function(msg) {
         user: {
             screen_name: modified.data.author
         }
-    }
+    };
+    modified.topic = 'twitter:addMessage';
     return modified;
 }
