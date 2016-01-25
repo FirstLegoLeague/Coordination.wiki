@@ -59,7 +59,7 @@ All these modules (scoring, caspar, display system, clock) can be used individua
 
 This requires some configuration in scoring, display system and clock, as well as some on mhub. Just to tell where these systems can find each other.
 
-Use the following configuration for mhub:
+Use the [following configuration for mhub](mhub_national_config.json):
 
 	{
 		"port": 13900,
@@ -83,7 +83,7 @@ We need the following connections for messages to flow:
 - **scoring** -> **overlay** to display rankings on displaySystem
 - **overlay** -> **clock** to start and stop the clock from the overlay controls
 
-This is a task for MHub Relay, use the [following configuration](mhub_national_config.json):
+This is a task for MHub Relay, use the [following configuration](mhub_relay_national_config.json):
 
 	{
 	    "connections": {
@@ -115,6 +115,8 @@ Note that the twitter and the scoring messages are transformed. The transformers
 
 - [transformTwitter.js](transformTwitter.js) (todo)
 - [transformScoring.js](transformScoring.js)
+
+Note: it is very convenient to just checkout this repository and run mhub and mhub-relay from that directory
 
 ### social media
 
