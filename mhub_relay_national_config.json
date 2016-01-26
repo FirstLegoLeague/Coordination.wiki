@@ -9,13 +9,12 @@
             "transform": "./transformTwitter.js"
         },
         "scoring->onq": {
-            "input": {"node": "local/scoring", "pattern": "ranking:*"},
+            "input": {"node": "local/scoring", "pattern": "*"},
             "output": "local/onq-in"
         },
         "onq->overlay": {
-            "input": {"node": "local/onq-out", "pattern": "ranking:*"},
-            "output": "local/overlay",
-            "transform": "./transformScoring.js"
+            "input": {"node": "local/onq-out", "pattern": "*"},
+            "output": "local/overlay"
         },
         "overlay->clock": {
             "input": {"node": "local/overlay", "pattern": "clock:*"},
