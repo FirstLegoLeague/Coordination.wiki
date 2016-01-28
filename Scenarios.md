@@ -61,11 +61,11 @@ This requires some configuration in scoring, display system and clock, as well a
 
 Use the [following configuration for mhub](mhub_national_config.json):
 
-	{
-		"port": 13900,
-		"nodes": ["overlay", "scoring", "twitter", "clock", "onq-in", "onq-out"],
-		"bindings": []
-	}
+    {
+        "port": 13900,
+        "nodes": ["overlay", "scoring", "twitter", "clock", "onq-in", "onq-out"],
+        "bindings": []
+    }
 
 Supply the following to the scoring app (in the settings window):
 
@@ -85,36 +85,9 @@ We need the following connections for messages to flow:
 
 This is a task for MHub Relay, use the [following configuration](mhub_relay_national_config.json):
 
-	{
-	    "connections": {
-	        "local": "ws://localhost:13900"
-	    },
-	    "bindings": {
-	        "twitter->overlay": {
-	            "input": {"node": "local/twitter", "pattern": "twitter:*"},
-	            "output": "local/overlay",
-	            "transform": "./transformTwitter.js",
-	        },
-	        "scoring->onq": {
-	            "input": {"node": "local/scoring", "pattern": "ranking:*"},
-	            "output": "local/onq-in"
-	        },
-	        "onq->overlay": {
-	            "input": {"node": "local/onq-out", "pattern": "ranking:*"},
-	            "output": "local/overlay",
-	            "transform": "./transformScoring.js",
-	        },
-	        "overlay->clock": {
-	            "input": {"node": "local/overlay", "pattern": "clock:*"},
-	            "output": "local/clock",
-	        }
-	    }
-	}
+Note that the twitter message is transformed. The transformers can be downloaded here:
 
-Note that the twitter and the scoring messages are transformed. The transformers can be downloaded here:
-
-- [transformTwitter.js](transformTwitter.js) (todo)
-- [transformScoring.js](transformScoring.js)
+- [transformTwitter.js](transformTwitter.js)
 
 Note: it is very convenient to just checkout this repository and run mhub and mhub-relay from that directory
 
