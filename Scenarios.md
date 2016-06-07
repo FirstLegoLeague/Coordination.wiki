@@ -63,7 +63,7 @@ Use the [following configuration for mhub](mhub_national_config.json):
 
     {
         "port": 13900,
-        "nodes": ["overlay", "scoring", "twitter", "clock", "onq-in", "onq-out"],
+        "nodes": ["default", "overlay", "scoring", "twitter", "clock", "onq-in", "onq-out"],
         "bindings": []
     }
 
